@@ -1,0 +1,5 @@
+.chessBoard{
+    display: inline-flex;
+    flex-direction: column;
+    gap: 0px;
+}
